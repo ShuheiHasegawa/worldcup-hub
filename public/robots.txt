@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Allow: /groups
+Allow: /group/*
+Allow: /country/*
+Allow: /country-lookup
+Allow: /team-members
+Disallow: /settings
+Disallow: /404
+
+Sitemap: https://example.com/sitemap.xml
